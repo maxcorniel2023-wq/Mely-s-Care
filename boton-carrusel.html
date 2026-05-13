@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mely's Care</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Georgia, serif;
+  background: linear-gradient(to bottom, #fde2ea, #ffffff);
+  color:#5a2f3a;
+  text-align:center;
+}
+
+header{
+  background:#f8c1d1;
+  padding:40px 20px;
+}
+
+header h1{
+  font-size:52px;
+  letter-spacing:3px;
+}
+
+header p{
+  margin-top:10px;
+  font-size:18px;
+}
+
+nav{
+  margin-top:20px;
+}
+
+
+nav a,
+.boton-carrusel a {
+  text-decoration:none;
+  background:#d98aa7;       
+  margin:0 15px;
+  font-size:18px;
+  font-weight:bold;
+  padding:12px 22px;
+  border:3px solid #bf6e8e;
+  border-radius:25px;
+  transition:0.3s ease;
+}
+
+nav a:hover,
+.boton-carrusel a:hover {
+  background:#e8a1be;
+  transform:scale(1.05);
+}
+
+nav a:active,
+.boton-carrusel a:active {
+  background:#f3bdd2;         
+}
+
+
+section{
+  padding:50px 20px;
+}
+
+section h2{
+  font-size:34px;
+  margin-bottom:25px;
+}
+
+.productos{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.producto{
+  background:#ffffff;
+  width:220px;
+  margin:15px;
+  padding:15px;
+  border-radius:25px;
+  border:4px solid #f2a7bd;
+}
+
+.producto img{
+  width:180px;
+  height:180px;
+  border-radius:20px;
+  object-fit:cover;
+}
+
+.producto h3{
+  margin-top:10px;
+  font-size:18px;
+}
+
+.producto p{
+  font-size:14px;
+  margin-top:5px;
+}
+
+.video video{
+  width:360px;
+  border-radius:25px;
+  border:4px solid #f2a7bd;
+}
+
+.contacto{
+  background:#fff5f8;
+}
+
+.contacto p{
+  font-size:18px;
+  margin:10px 0;
+}
+
+footer{
+  background:#f8c1d1;
+  padding:20px;
+  margin-top:40px;
+  font-size:16px;
+}
+
+.slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.slider-track {
+  display: flex;
+  width: 500%; 
+  animation: mover 35s infinite; 
+}
+
+.slider-track img {
+  width: 100%;
+  height: 550px;        
+  object-fit: cover;    
+  margin: 0 20px;       
+  border-radius: 12px
+}
+
+
+@keyframes mover {
+
+  90%  { transform: translateX(-60%); }
+  90%  { transform: translateX(-70%); }
+  100%  { transform: translateX(-80%); }
+  90%  { transform: translateX(-90%); }
+  90%  { transform: translateX(-100%); }
+  
+
+ 
+}
+
+.boton-carrusel {
+  text-align: center;
+  margin-top: 20px;
+}
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Mely's Care</h1>
+  <p>Cremas faciales y corporales con esencia floral</p>
+
+  <nav>
+    <a href="inicio.html">Inicio</a>
+    <a href="faciales.html">Faciales</a>
+    <a href="corporales.html">Corporales</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="cuidado_pelo.html">Cuidado del Pelo</a>
+    <a href="jabones.html">Jabones</a>
+  </nav>
+</header>
+
+<section id="inicio">
+  <h2>Bienvenida</h2>
+  <p>Belleza suave, aromas florales y cuidado natural para tu piel</p>
+</section>
+
+<div class="carrusel">
+  <div class="imagenes">
+    <img src="img/img de chica tulipan.jpg">
+    <img src="img/crema corporal chica.jpg">
+    <img src="img/chica recostada.jpg">
+    <img src="img/shamppo chica.jpg">
+    <img src="img/jabon intimo mujeres carusel.jpg">
+  </div>
+</div>

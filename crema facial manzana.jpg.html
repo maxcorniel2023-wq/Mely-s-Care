@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crema de Manzana</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Georgia, serif;
+  background: linear-gradient(to bottom, #fff5f0, #ffffff);
+  color:#fcc9c9;
+}
+
+
+nav{
+  background:#fad3d3;
+  padding:15px;
+  text-align:center;
+  font-size:22px;
+  font-weight:bold;
+  color:white;
+}
+
+
+.hero{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.hero h1{
+  font-size:50px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:18px;
+  max-width:500px;
+  margin:auto;
+}
+
+
+.producto{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:center;
+  padding:40px;
+  gap:40px;
+}
+
+.producto img{
+  width:300px;
+  border-radius:20px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.info{
+  max-width:400px;
+}
+
+.info h2{
+  margin-bottom:15px;
+}
+
+.info p{
+  margin-bottom:20px;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  background:#f8c8c8;
+  color:white;
+  font-size:16px;
+  border-radius:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#ebabab;
+}
+
+
+.beneficios{
+  background:#e0a6a6;
+  padding:40px;
+  text-align:center;
+}
+
+
+
+.beneficios h2{
+  margin-bottom:20px;
+}
+
+.lista{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+
+.item{
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  width:200px;
+  box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#e0a6a6;
+  color:white;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+ Mely's Care 
+</nav>
+
+<section class="hero">
+  <h1>Crema de Manzana Natural</h1>
+  <p>Hidrata, nutre y deja tu piel suave con el poder natural de la manzana </p>
+</section>
+
+<section class="producto">
+  <img src="img/crema facial manzana.jpg" alt="Crema de manzana">
+
+  <div class="info">
+    <h2>¿Qué es?</h2>
+    <p>Nuestra crema de manzana está hecha con extractos naturales que ayudan a rejuvenecer la piel, aportando frescura y suavidad.</p>
+    
+  <button onclick="agregar('Manzana',150)">Agregar al carrito</button></div>
+  </div>
+</section>
+
+
+
+
+<section class="beneficios">
+  <h2>Beneficios</h2>
+
+  <div class="lista">
+    <div class="item"> Hidratación profunda</div>
+    <div class="item"> Piel más suave</div>
+    <div class="item"> Ingredientes naturales</div>
+    <div class="item"> Aroma fresco</div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Mely's Care - Todos los derechos reservados
+</footer>
+
+</body>
+</html>
